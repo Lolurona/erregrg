@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Письмо‑призыв — Государственный образец</title>
+  <style>
+    :root{
+      --bg:#101012;
+      --paper:#f5efe6;
+      --ink:#202022;
+      --accent:#7a0c10;
+      --accent-dark:#4f070a;
+      --gold:#b8a156;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body{
+      margin:0; background: radial-gradient(1200px 800px at 70% -20%, #18181b 0%, var(--bg) 60%),
+                         radial-gradient(900px 600px at -10% 120%, #1a1a1f 0%, var(--bg) 60%);
+      color: var(--ink);
+      font-family: "Times New Roman", Georgia, "Noto Serif", serif;
+      line-height: 1.4;
+    }
+    .wrap{ max-width: 980px; margin: 40px auto; padding: 24px; }
+    .document{
+      position: relative;
+      background: var(--paper);
+      box-shadow: 0 24px 60px rgba(0,0,0,.55), 0 2px 0 var(--accent-dark) inset;
+      border-radius: 6px;
+      padding: 36px 36px 28px;
+      border: 12px double var(--accent);
+      outline: 6px solid var(--gold);
+    }
+    .masthead{ display: grid; grid-template-columns: 96px 1fr 96px; align-items: center; gap: 16px; }
+    .crest{ width: 96px; height: 96px; display: grid; place-items: center; }
+    .titleblock{ text-align: center; }
+    .title-ru{ font-variant: small-caps; letter-spacing: .06em; font-size: 20px; color:#111; margin: 0 0 6px; }
+    .title-doc{ font-size: 32px; margin: 8px 0 0; letter-spacing: .04em; }
+    .divider{ margin: 18px 0 20px; height: 10px; position: relative; }
+    .divider::before, .divider::after{ content:""; position:absolute; left:0; right:0; height:2px; background: linear-gradient(90deg,var(--accent),var(--accent-dark)); }
+    .divider::before{ top:0; }
+    .divider::after{ bottom:0; }
+    .divider .dot{ width: 14px; height:14px; border-radius: 50%; background: var(--gold); border: 2px solid var(--accent-dark); margin: 0 auto; position: relative; top: -3px; }
+    .meta{ display:grid; grid-template-columns: repeat(auto-fit,minmax(240px,1fr)); gap: 8px 16px; margin-bottom: 16px; }
+    .meta .item{ font-size: 14px; }
+    .meta .label{ color:#4d4d4d; }
+    .body{ font-size: 18px; }
+    .body p{ margin: 0 0 12px; }
+    .blockquote{ border-left: 4px solid var(--accent); padding: 10px 12px; background: #f7f1e7; margin: 12px 0; font-size: 17px; }
+    .siggrid{ display:grid; grid-template-columns: 1fr 1fr; gap: 24px; margin-top: 18px; }
+    .sigbox{ border: 1px dashed #9d8f6a; padding: 12px; height: 120px; display:flex; flex-direction: column; justify-content: flex-end; gap: 8px; }
+    .sigline{ border-top: 1px solid #525252; padding-top: 6px; font-size: 14px; color:#333; }
+    .footer{ margin-top: 18px; font-size: 12px; color:#4a4a4a; display:flex; justify-content: space-between; align-items:center; gap: 12px; }
+    .btns{ display:flex; gap:10px; flex-wrap:wrap; }
+    .btn{ appearance: none; border: 0; cursor: pointer; padding: 10px 14px; border-radius: 4px;
+      background: linear-gradient(#a61a20, var(--accent-dark)); color:#fff; font-weight: 700; letter-spacing: .03em;
+      box-shadow: 0 2px 0 #330507; text-transform: uppercase; font-size: 12px; }
+    @media print{ body{ background: none; } .wrap{ margin: 0; } .document{ box-shadow:none; margin:0; border: 10px double #000; outline: none; } .btns{ display:none; } }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="btns">
+      <button class="btn" onclick="window.print()">Печать</button>
+    </div>
+
+    <article class="document" role="document" aria-label="Письмо‑призыв">
+      <header class="masthead">
+        <div class="crest"></div>
+        <div class="titleblock">
+          <h1 class="title-ru">ГЕНЕРАЛЬНОЕ ПРАВИТЕЛЬСТВО РЕЙХС‑СВЯТОСЛАВСКОЙ РЕСПУБЛИКИ</h1>
+          <h2 class="title-doc">ПИСЬМО‑ПРИЗЫВ (ПОВЕСТКА)</h2>
+        </div>
+        <div class="crest"></div>
+      </header>
+
+      <div class="divider"><div class="dot"></div></div>
+
+      <section class="meta" aria-label="Реквизиты">
+        <div class="item"><span class="label">Номер документа:&nbsp;</span><strong>ПП‑093/2025</strong></div>
+        <div class="item"><span class="label">Дата составления:&nbsp;</span><strong>06 сентября 2025 года</strong></div>
+        <div class="item"><span class="label">Место составления:&nbsp;</span><strong>г. Святостолие</strong></div>
+        <div class="item"><span class="label">Статус:&nbsp;</span><span class="badge">Срочно</span></div>
+      </section>
+
+      <section class="body" aria-label="Содержание письма">
+        <p><strong>Кому:</strong> Гражданину <strong>Василевскому Максиму Витальевичу</strong>.</p>
+        <p>На основании действующего законодательства и приказа Генерального Правительства Рейхс‑Святославской Республики № 227‑Г от 06.09.2025, Вы подлежите призыву на действительную службу.</p>
+        <div class="blockquote">
+          <p><strong>Требуется явка:</strong> <em>08 сентября 2025 года</em>, к <em>09:00</em>, в <strong>Центральный призывной пункт г. Святостолия</strong>.</p>
+        </div>
+        <p><strong>Предварительное назначение:</strong> Гейский батальон особого назначения.</p>
+        <p><strong>Задача подразделения:</strong> участие в походе и штурмовых действиях на направлении Киев.</p>
+      </section>
+
+      <section class="siggrid" aria-label="Подписи и подтверждения">
+        <div class="sigbox">
+          <div class="sigline">Генеральный канцлер и председатель</div>
+          <div class="sigline">Владислав Зырянов</div>
+          <div class="sigline">(подпись) ___________________________</div>
+          <div class="sigline">Дата: «06» сентября 2025 г.</div>
+        </div>
+        <div class="sigbox">
+          <div class="sigline">Председатель Призывной комиссии</div>
+          <div class="sigline">(подпись) ___________________________</div>
+          <div class="sigline">Дата: «____» __________ 2025 г.</div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div>Регистрационный штамп № <strong>RS‑A‑51274</strong></div>
+        <div>М.П.</div>
+      </footer>
+    </article>
+  </div>
+</body>
+</html>
